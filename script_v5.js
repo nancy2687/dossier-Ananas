@@ -151,8 +151,6 @@ document.addEventListener("DOMContentLoaded", () => {
     /* ======================================
        AFFICHAGE DES DOSSIERS
     ====================================== */
-
-
 function afficherDossiers() {
 
     missions.forEach((mission, index) => {
@@ -169,6 +167,21 @@ function afficherDossiers() {
         dossier.classList.toggle("termine", termine);
         dossier.classList.toggle("accessible", accessible);
         dossier.classList.toggle("verrouille", !accessible && !termine);
+
+        // Mise à jour du statut
+        const paragraphes = dossier.querySelectorAll("p");
+        const statut = paragraphes[paragraphes.length - 1];
+
+        if (statut) {
+
+            if (termine) {
+                statut.textContent = "Statut : 🟢 Mission terminée";
+            } else if (accessible) {
+                statut.textContent = "Statut : 🟡 Accès autorisé";
+            } else {
+                statut.textContent = "Statut : 🔒 Accès refusé";
+            }
+        }
 
         // Gestion du lien vers le dossier
         const lien = dossier.querySelector("a");
@@ -199,6 +212,7 @@ function afficherDossiers() {
 
     });
 }
+
 
 
     /* ======================================

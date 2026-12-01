@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -8,14 +9,15 @@
     <title>Dossier A.N.A.N.A.S</title>
 
     <link rel="stylesheet" href="accueil.css">
-	<link rel="icon" type="image/png" href="logo_ananas.png">
-	<link rel="apple-touch-icon" href="logo_ananas.png">
+    <link rel="icon" type="image/png" href="logo_ananas.png">
+    <link rel="apple-touch-icon" href="logo_ananas.png">
 </head>
 
 <body>
 
     <header>
-	<img src="logo_ananas.png" alt="LOGO A.N.A.N.A.S." />
+        <img src="logo_ananas.png" alt="LOGO A.N.A.N.A.S." />
+
         <h1>DOSSIER A.N.A.N.A.S</h1>
 
         <p>
@@ -54,26 +56,37 @@
                 </p>
 
                 <p>
-                    <strong>Dossier actuel :</strong> 001
+                    <strong>Dossier actuel :</strong>
+                    <span id="dossier-actuel">001</span>
                 </p>
 
                 <p>
-                    <strong>Niveau d'accès :</strong> Niveau 1 - En attente d'activation
+                    <strong>Niveau d'accès :</strong>
+                    <span id="niveau-acces">Niveau 1</span>
                 </p>
 
             </div>
 
         </section>
 
-		<section class="aides">
-		<h2> Aides de la voyageuse </h2>
-		<h3> Ton amie précieuse pour cette aventure</h3>
-		
-		<p> "Je suis là pour t'accompagner dans la résolution de ton enquête en voyageant en même temps que toi entre chaque énigme, mais jamais je ne résoudrais à ta place une énigme. <br>
-		La Gardienne t'a choisi pour que tu ressoudes les énigmes seule et avec mon aide. <br> 
-		Bonne chance et je suis là si besoin, de deux façons différentes : aides simples : je te donne 1 indice sans te donner la réponse, aides logique : je te donne 1 indice de logique. <br> 
-		Les indices logiques ne peuvent pas être lus sans avoir débloqué les indices simples"</p>
-		</section>
+
+        <section class="aides">
+
+            <h2>Aides de la voyageuse</h2>
+
+            <h3>Ton amie précieuse pour cette aventure</h3>
+
+            <p>
+                "Je suis là pour t'accompagner dans la résolution de ton enquête en voyageant en même temps que toi entre chaque énigme, mais jamais je ne résoudrais à ta place une énigme.
+                <br>
+                La Gardienne t'a choisi pour que tu ressoudes les énigmes seule et avec mon aide.
+                <br>
+                Bonne chance et je suis là si besoin, de deux façons différentes : aides simples : je te donne 1 indice sans te donner la réponse, aides logique : je te donne 1 indice de logique.
+                <br>
+                Les indices logiques ne peuvent pas être lus sans avoir débloqué les indices simples"
+            </p>
+
+        </section>
 
 
         <section class="archives">
@@ -81,22 +94,25 @@
             <h2>Archives A.N.A.N.A.S</h2>
 
 
-            <label for="reponseMission1">
-                mot de réponse (4 à 20 caractères en MAJUSCULES)&nbsp;:
-            </label>
+            <!-- DOSSIER 001 -->
 
-            <input
-                type="text"
-                id="reponseMission1"
-                name="reponse"
-                required
-                minlength="4"
-                maxlength="20"
-                size="10"
-            />
+            <div class="archive ouverte dossier-001">
 
+                <h3>📁 Dossier 001</h3>
 
-            <div class="archive ouverte">
+                <label for="reponseMission1">
+                    Mot de réponse (4 à 20 caractères en MAJUSCULES) :
+                </label>
+
+                <input
+                    type="text"
+                    id="reponseMission1"
+                    name="reponseMission1"
+                    required
+                    minlength="4"
+                    maxlength="20"
+                    size="10"
+                />
 
                 <button id="btnMission1">Valider</button>
 
@@ -106,40 +122,154 @@
                     Statut : 🔒 Accès refusé
                 </p>
 
+                <a href="1/dossier-001.html" hidden>
+                    Consulter le dossier
+                </a>
+
             </div>
 
 
-            <div class="archive verrouille">
+            <!-- DOSSIER 002 -->
 
-                🔒 Dossier 002
+            <div class="archive verrouille dossier-002">
+
+                <h3>🔒 Dossier 002</h3>
+
+                <label for="reponseMission2">
+                    Mot de réponse :
+                </label>
+
+                <input
+                    type="text"
+                    id="reponseMission2"
+                    name="reponseMission2"
+                    maxlength="20"
+                    size="10"
+                />
+
+                <button id="btnMission2">Valider</button>
+
+                <p id="messageMission2"></p>
 
                 <p>
-                    <a href="#">Statut : Accès refusé</a>
+                    Statut : 🔒 Accès refusé
                 </p>
+
+                <a href="2/dossier-002.html" hidden>
+                    Consulter le dossier
+                </a>
 
             </div>
 
 
-            <div class="archive verrouille">
+            <!-- DOSSIER 003 -->
 
-                🔒 Dossier 003
+            <div class="archive verrouille dossier-003">
 
-                <p>
-                    <a href="#">Statut : Accès refusé</a>
-                </p>
+                <h3>🔒 Dossier 003</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 004 -->
+
+            <div class="archive verrouille dossier-004">
+
+                <h3>🔒 Dossier 004</h3>
+
+                <p>Statut : Accès refusé</p>
 
             </div>
 
 
-            <div class="archive verrouille">
+            <!-- DOSSIER 005 
 
-                🔒 Archives secrètes
+            <div class="archive verrouille dossier-005">
 
-                <p>
-                    Statut : Niveau d'autorisation insuffisant
-                </p>
+                <h3>🔒 Dossier 005</h3>
+
+                <p>Statut : Accès refusé</p>
 
             </div>
+
+
+            <!-- DOSSIER 006 
+
+            <div class="archive verrouille dossier-006">
+
+                <h3>🔒 Dossier 006</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 007 
+
+            <div class="archive verrouille dossier-007">
+
+                <h3>🔒 Dossier 007</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 008
+
+            <div class="archive verrouille dossier-008">
+
+                <h3>🔒 Dossier 008</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 009 
+
+            <div class="archive verrouille dossier-009">
+
+                <h3>🔒 Dossier 009</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 010 -
+
+            <div class="archive verrouille dossier-010">
+
+                <h3>🔒 Dossier 010</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 011 
+
+            <div class="archive verrouille dossier-011">
+
+                <h3>🔒 Dossier 011</h3>
+
+                <p>Statut : Accès refusé</p>
+
+            </div>
+
+
+            <!-- DOSSIER 012 
+
+            <div class="archive verrouille dossier-012">
+
+                <h3>🔒 Archives secrètes — Dossier 012</h3>
+
+                <p>Statut : Niveau d'autorisation insuffisant</p>
+
+            </div>-->
 
         </section>
 
@@ -170,7 +300,7 @@
     </footer>
 
 
-    <script src="script_v4.js"></script>
+    <script src="script_v5.js"></script>
 
 </body>
 
