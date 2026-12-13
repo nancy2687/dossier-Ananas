@@ -26,17 +26,9 @@ h1 {
             padding: 25px;
             background-color: #111820;
         }
-.archive img {
-    width: 120px;
-    height: 100px;
-    object-fit: contain;
-    display: block;
-    margin: 10px auto;
-}
-.archive img[src$=".jpg"],
-.archive img[src$=".JPG"] {
-    width: 120px;
-    height: 100px;
+.petite-image {
+    width: 150px;
+    height: auto;
     object-fit: contain;
     display: block;
     margin: 10px auto;
