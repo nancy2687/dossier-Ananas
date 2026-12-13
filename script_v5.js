@@ -167,6 +167,11 @@ function afficherDossiers() {
         dossier.classList.toggle("termine", termine);
         dossier.classList.toggle("accessible", accessible);
         dossier.classList.toggle("verrouille", !accessible && !termine);
+        const titre = dossier.querySelector("h3");
+
+       if (titre) {
+         titre.textContent = (accessible || termine ? "📁 " : "🔒 ") + "Dossier " + mission.numero;
+      }
 
         // Mise à jour du statut
         const paragraphes = dossier.querySelectorAll("p");
