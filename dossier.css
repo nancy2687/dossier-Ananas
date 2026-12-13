@@ -33,7 +33,14 @@ h1 {
     display: block;
     margin: 10px auto;
 }
-
+.archive img[src$=".jpg"],
+.archive img[src$=".JPG"] {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
 .titre {
             font-size: 24px;
             margin-bottom: 20px;
